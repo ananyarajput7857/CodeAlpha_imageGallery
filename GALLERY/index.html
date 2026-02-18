@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- main gallery container -->
+    <div class="gallery-wrapper">
+        <div class="img-container">
+            <img id="current-image" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=687&auto=format&fit=crop" alt="Gallery Image">
+        </div>
+        <div class="control-container">
+            <button id="prev" class="gallery-btn">Prev</button>
+            <button id="next" class="gallery-btn">Next</button>
+        </div>
+        <!-- thumbnails row -->
+        <div id="thumbnails" class="thumbs"></div>
+    </div>
+
+    <!-- hidden list of sources for JS to load -->
+    <ul id="image-list" style="display:none">
+        <li>https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=687&auto=format&fit=crop</li>
+        <li>https://plus.unsplash.com/premium_photo-1664874602568-0304428709b3?q=80&w=687&auto=format&fit=crop</li>
+        <li>https://images.unsplash.com/photo-1640246725035-ba98549a943a?q=80&w=687&auto=format&fit=crop</li>
+        <li>https://plus.unsplash.com/premium_photo-1673757099299-73a9611dac1a?q=80&w=687&auto=format&fit=crop</li>
+        <li>https://plus.unsplash.com/premium_photo-1668485966810-cbd0f685f58f?q=80&w=764&auto=format&fit=crop</li>
+        <li>https://plus.unsplash.com/premium_photo-1682095661711-f5d67d0e75a9?q=80&w=687&auto=format&fit=crop</li>
+        <li>https://plus.unsplash.com/premium_photo-1682095757120-c9abb908ed60?q=80&w=687&auto=format&fit=crop</li>
+        <li>https://plus.unsplash.com/premium_photo-1664476946415-19cdad721c53?q=80&w=687&auto=format&fit=crop</li>
+        <li>https://plus.unsplash.com/premium_photo-1673758899533-53c7addeaf78?q=80&w=687&auto=format&fit=crop</li>
+        <li>https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=687&auto=format&fit=crop</li>
+        
+    </ul>
+    <script src="javascript.js"></script>
+    
+</body>
+</html>

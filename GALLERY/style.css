@@ -1,0 +1,123 @@
+ * {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+ }
+
+ body {
+    background: #ecf4fb;
+ }
+
+.gallery-wrapper {
+    height: 100vh; /* fixed full viewport height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+.gallery-wrapper .img-container {
+    width: 100%;
+    max-width: 90vw;
+    max-height: 60vh; /* smaller container so image + controls fit without scroll */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-wrapper img {
+    max-width: 100%;
+    max-height: 100%; /* occupy only 60% of container height */
+    object-fit: contain; /* ensure whole image is visible */
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+ }
+
+@media (max-width: 600px) {
+    .thumbs img {
+        width: 50px;
+        height: 35px;
+    }
+}
+
+ .gallery-wrapper img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+ }
+
+ /* thumbnails row */
+ .thumbs {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+ }
+
+ /* scrollbar styling for thumbnails */
+ .thumbs::-webkit-scrollbar {
+    height: 6px;
+ }
+ .thumbs::-webkit-scrollbar-thumb {
+    background: rgba(0,0,0,0.2);
+    border-radius: 3px;
+ }
+ .thumbs::-webkit-scrollbar-track {
+    background: transparent;
+ }
+
+ .thumbs img {
+    width: 60px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+ }
+
+ .thumbs img:hover {
+    opacity: 1;
+    transform: scale(1.1);
+ }
+
+ .active-thumb {
+    opacity: 1 !important;
+    border: 2px solid #4a90e2;
+ }
+
+ .control-container {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+ }
+
+ .gallery-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #4a90e2;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+ }
+
+ .gallery-btn:hover {
+    background-color: #357ab8;
+    transform: translateY(-2px);
+ }
+
+ /* small screens adjust button size */
+ @media (max-width: 480px) {
+    .gallery-btn {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+ }
